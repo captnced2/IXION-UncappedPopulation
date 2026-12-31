@@ -1,5 +1,5 @@
 # Uncapped Population
-[Nexusmods](https://www.nexusmods.com/ixion/mods/26)
+[Nexusmods](https://www.nexusmods.com/ixion/mods/26)  
 <br>
 This mod allows you to change the usual population cap of 6000 to any number you want via a setting. Because of the games design you can only do so in the main menu.  
 <br>
