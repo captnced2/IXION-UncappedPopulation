@@ -1,8 +1,9 @@
 # Uncapped Population
-
+[Nexusmods](https://www.nexusmods.com/ixion/mods/26)
 <br>
-This mod allows you to change the usual population cap of 6000 to any number you want via a setting. Because of the games design you can only do so in the main menu.
-Very high caps (such as 50.000) take a long amount of time to save and load. It will also inflate the save file size by quite a bit.
+This mod allows you to change the usual population cap of 6000 to any number you want via a setting. Because of the games design you can only do so in the main menu.  
+<br>
+Very high caps (such as 50.000) take a long amount of time to save and load. It will also inflate the save file size by quite a bit.  
 Loading a save with a lower cap than it was saved with will erase all people above the new cap from existance.
 
 # Installation
